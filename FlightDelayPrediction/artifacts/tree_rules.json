@@ -1,0 +1,2562 @@
+{
+  "categories": {
+    "airline": [
+      "IndiGo",
+      "Air India",
+      "SpiceJet",
+      "Air India Express",
+      "Vistara",
+      "Akasa Air"
+    ],
+    "origin": [
+      "AMD",
+      "PNQ",
+      "BOM",
+      "COK",
+      "MAA",
+      "CCU",
+      "GOI",
+      "BLR",
+      "HYD",
+      "DEL"
+    ],
+    "destination": [
+      "DEL",
+      "PNQ",
+      "GOI",
+      "BLR",
+      "AMD",
+      "COK",
+      "CCU",
+      "HYD",
+      "BOM",
+      "MAA"
+    ],
+    "weather_condition": [
+      "Clear",
+      "Cloudy",
+      "Rain",
+      "Fog",
+      "Thunderstorm"
+    ]
+  },
+  "nodes": {
+    "0": {
+      "id": 0,
+      "prediction": 0.0,
+      "impurityStats": [
+        5924.0,
+        2155.0
+      ],
+      "rawCount": 8079,
+      "gain": 0.03382157809461117,
+      "leftChild": 1,
+      "rightChild": 64,
+      "featureIndex": 3,
+      "thresholdOrCategories": [
+        3.0,
+        4.0
+      ],
+      "numCategories": 6
+    },
+    "1": {
+      "id": 1,
+      "prediction": 1.0,
+      "impurityStats": [
+        419.0,
+        635.0
+      ],
+      "rawCount": 1054,
+      "gain": 0.04356840061114736,
+      "leftChild": 2,
+      "rightChild": 39,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        12.75
+      ],
+      "numCategories": -1
+    },
+    "2": {
+      "id": 2,
+      "prediction": 0.0,
+      "impurityStats": [
+        294.0,
+        250.0
+      ],
+      "rawCount": 544,
+      "gain": 0.012568226756965617,
+      "leftChild": 3,
+      "rightChild": 18,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        5.5
+      ],
+      "numCategories": -1
+    },
+    "3": {
+      "id": 3,
+      "prediction": 0.0,
+      "impurityStats": [
+        91.0,
+        43.0
+      ],
+      "rawCount": 134,
+      "gain": 0.024626528146243,
+      "leftChild": 4,
+      "rightChild": 5,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "numCategories": 11
+    },
+    "4": {
+      "id": 4,
+      "prediction": 0.0,
+      "impurityStats": [
+        22.0,
+        2.0
+      ],
+      "rawCount": 24,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "5": {
+      "id": 5,
+      "prediction": 0.0,
+      "impurityStats": [
+        69.0,
+        41.0
+      ],
+      "rawCount": 110,
+      "gain": 0.018141791689463588,
+      "leftChild": 6,
+      "rightChild": 15,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        0.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "numCategories": 7
+    },
+    "6": {
+      "id": 6,
+      "prediction": 0.0,
+      "impurityStats": [
+        56.0,
+        26.0
+      ],
+      "rawCount": 82,
+      "gain": 0.021588532171710362,
+      "leftChild": 7,
+      "rightChild": 12,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        21.25
+      ],
+      "numCategories": -1
+    },
+    "7": {
+      "id": 7,
+      "prediction": 0.0,
+      "impurityStats": [
+        46.0,
+        16.0
+      ],
+      "rawCount": 62,
+      "gain": 0.042465235077097596,
+      "leftChild": 8,
+      "rightChild": 9,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        0.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "numCategories": 11
+    },
+    "8": {
+      "id": 8,
+      "prediction": 0.0,
+      "impurityStats": [
+        34.0,
+        6.0
+      ],
+      "rawCount": 40,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "9": {
+      "id": 9,
+      "prediction": 0.0,
+      "impurityStats": [
+        12.0,
+        10.0
+      ],
+      "rawCount": 22,
+      "gain": 0.10798898071625365,
+      "leftChild": 10,
+      "rightChild": 11,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        0.0,
+        2.0,
+        3.0,
+        6.0,
+        8.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "10": {
+      "id": 10,
+      "prediction": 0.0,
+      "impurityStats": [
+        8.0,
+        2.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "11": {
+      "id": 11,
+      "prediction": 1.0,
+      "impurityStats": [
+        4.0,
+        8.0
+      ],
+      "rawCount": 12,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "12": {
+      "id": 12,
+      "prediction": 0.0,
+      "impurityStats": [
+        10.0,
+        10.0
+      ],
+      "rawCount": 20,
+      "gain": 0.020000000000000018,
+      "leftChild": 13,
+      "rightChild": 14,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        2.5
+      ],
+      "numCategories": -1
+    },
+    "13": {
+      "id": 13,
+      "prediction": 1.0,
+      "impurityStats": [
+        4.0,
+        6.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "14": {
+      "id": 14,
+      "prediction": 0.0,
+      "impurityStats": [
+        6.0,
+        4.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "15": {
+      "id": 15,
+      "prediction": 1.0,
+      "impurityStats": [
+        13.0,
+        15.0
+      ],
+      "rawCount": 28,
+      "gain": 0.047487176688857324,
+      "leftChild": 16,
+      "rightChild": 17,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        0.0,
+        3.0,
+        5.0,
+        6.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "16": {
+      "id": 16,
+      "prediction": 0.0,
+      "impurityStats": [
+        10.0,
+        7.0
+      ],
+      "rawCount": 17,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "17": {
+      "id": 17,
+      "prediction": 1.0,
+      "impurityStats": [
+        3.0,
+        8.0
+      ],
+      "rawCount": 11,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "18": {
+      "id": 18,
+      "prediction": 1.0,
+      "impurityStats": [
+        203.0,
+        207.0
+      ],
+      "rawCount": 410,
+      "gain": 0.0046780705185656135,
+      "leftChild": 19,
+      "rightChild": 28,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        1.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "19": {
+      "id": 19,
+      "prediction": 0.0,
+      "impurityStats": [
+        48.0,
+        33.0
+      ],
+      "rawCount": 81,
+      "gain": 0.03926348000422081,
+      "leftChild": 20,
+      "rightChild": 21,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        1.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "20": {
+      "id": 20,
+      "prediction": 0.0,
+      "impurityStats": [
+        14.0,
+        2.0
+      ],
+      "rawCount": 16,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "21": {
+      "id": 21,
+      "prediction": 0.0,
+      "impurityStats": [
+        34.0,
+        31.0
+      ],
+      "rawCount": 65,
+      "gain": 0.04135572572224143,
+      "leftChild": 22,
+      "rightChild": 27,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        18.5
+      ],
+      "numCategories": -1
+    },
+    "22": {
+      "id": 22,
+      "prediction": 1.0,
+      "impurityStats": [
+        21.0,
+        27.0
+      ],
+      "rawCount": 48,
+      "gain": 0.04594624125874125,
+      "leftChild": 23,
+      "rightChild": 26,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        0.0,
+        3.0,
+        4.0
+      ],
+      "numCategories": 7
+    },
+    "23": {
+      "id": 23,
+      "prediction": 0.0,
+      "impurityStats": [
+        15.0,
+        11.0
+      ],
+      "rawCount": 26,
+      "gain": 0.026627218934911295,
+      "leftChild": 24,
+      "rightChild": 25,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "numCategories": 11
+    },
+    "24": {
+      "id": 24,
+      "prediction": 0.0,
+      "impurityStats": [
+        9.0,
+        4.0
+      ],
+      "rawCount": 13,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "25": {
+      "id": 25,
+      "prediction": 1.0,
+      "impurityStats": [
+        6.0,
+        7.0
+      ],
+      "rawCount": 13,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "26": {
+      "id": 26,
+      "prediction": 1.0,
+      "impurityStats": [
+        6.0,
+        16.0
+      ],
+      "rawCount": 22,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "27": {
+      "id": 27,
+      "prediction": 0.0,
+      "impurityStats": [
+        13.0,
+        4.0
+      ],
+      "rawCount": 17,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "28": {
+      "id": 28,
+      "prediction": 1.0,
+      "impurityStats": [
+        155.0,
+        174.0
+      ],
+      "rawCount": 329,
+      "gain": 0.00731186449524306,
+      "leftChild": 29,
+      "rightChild": 38,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        11.25
+      ],
+      "numCategories": -1
+    },
+    "29": {
+      "id": 29,
+      "prediction": 1.0,
+      "impurityStats": [
+        145.0,
+        171.0
+      ],
+      "rawCount": 316,
+      "gain": 0.006092665873133896,
+      "leftChild": 30,
+      "rightChild": 35,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        14.5
+      ],
+      "numCategories": -1
+    },
+    "30": {
+      "id": 30,
+      "prediction": 0.0,
+      "impurityStats": [
+        78.0,
+        73.0
+      ],
+      "rawCount": 151,
+      "gain": 0.016708582405405847,
+      "leftChild": 31,
+      "rightChild": 32,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        1.0,
+        5.0,
+        6.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "31": {
+      "id": 31,
+      "prediction": 0.0,
+      "impurityStats": [
+        29.0,
+        15.0
+      ],
+      "rawCount": 44,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "32": {
+      "id": 32,
+      "prediction": 1.0,
+      "impurityStats": [
+        49.0,
+        58.0
+      ],
+      "rawCount": 107,
+      "gain": 0.015913008488779384,
+      "leftChild": 33,
+      "rightChild": 34,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        12.5
+      ],
+      "numCategories": -1
+    },
+    "33": {
+      "id": 33,
+      "prediction": 1.0,
+      "impurityStats": [
+        33.0,
+        48.0
+      ],
+      "rawCount": 81,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "34": {
+      "id": 34,
+      "prediction": 0.0,
+      "impurityStats": [
+        16.0,
+        10.0
+      ],
+      "rawCount": 26,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "35": {
+      "id": 35,
+      "prediction": 1.0,
+      "impurityStats": [
+        67.0,
+        98.0
+      ],
+      "rawCount": 165,
+      "gain": 0.01663237195704729,
+      "leftChild": 36,
+      "rightChild": 37,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        24.65
+      ],
+      "numCategories": -1
+    },
+    "36": {
+      "id": 36,
+      "prediction": 1.0,
+      "impurityStats": [
+        55.0,
+        92.0
+      ],
+      "rawCount": 147,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "37": {
+      "id": 37,
+      "prediction": 0.0,
+      "impurityStats": [
+        12.0,
+        6.0
+      ],
+      "rawCount": 18,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "38": {
+      "id": 38,
+      "prediction": 0.0,
+      "impurityStats": [
+        10.0,
+        3.0
+      ],
+      "rawCount": 13,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "39": {
+      "id": 39,
+      "prediction": 1.0,
+      "impurityStats": [
+        125.0,
+        385.0
+      ],
+      "rawCount": 510,
+      "gain": 0.006126269215497304,
+      "leftChild": 40,
+      "rightChild": 51,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        3.0,
+        4.0,
+        7.0
+      ],
+      "numCategories": 11
+    },
+    "40": {
+      "id": 40,
+      "prediction": 1.0,
+      "impurityStats": [
+        48.0,
+        96.0
+      ],
+      "rawCount": 144,
+      "gain": 0.01965601965601954,
+      "leftChild": 41,
+      "rightChild": 44,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        1.0,
+        7.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "41": {
+      "id": 41,
+      "prediction": 0.0,
+      "impurityStats": [
+        17.0,
+        16.0
+      ],
+      "rawCount": 33,
+      "gain": 0.11570247933884292,
+      "leftChild": 42,
+      "rightChild": 43,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        3.5
+      ],
+      "numCategories": -1
+    },
+    "42": {
+      "id": 42,
+      "prediction": 0.0,
+      "impurityStats": [
+        10.0,
+        2.0
+      ],
+      "rawCount": 12,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "43": {
+      "id": 43,
+      "prediction": 1.0,
+      "impurityStats": [
+        7.0,
+        14.0
+      ],
+      "rawCount": 21,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "44": {
+      "id": 44,
+      "prediction": 1.0,
+      "impurityStats": [
+        31.0,
+        80.0
+      ],
+      "rawCount": 111,
+      "gain": 0.017822056432095112,
+      "leftChild": 45,
+      "rightChild": 46,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        4.0
+      ],
+      "numCategories": 7
+    },
+    "45": {
+      "id": 45,
+      "prediction": 0.0,
+      "impurityStats": [
+        7.0,
+        6.0
+      ],
+      "rawCount": 13,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "46": {
+      "id": 46,
+      "prediction": 1.0,
+      "impurityStats": [
+        24.0,
+        74.0
+      ],
+      "rawCount": 98,
+      "gain": 0.01009680309971872,
+      "leftChild": 47,
+      "rightChild": 50,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        30.05
+      ],
+      "numCategories": -1
+    },
+    "47": {
+      "id": 47,
+      "prediction": 1.0,
+      "impurityStats": [
+        8.0,
+        13.0
+      ],
+      "rawCount": 21,
+      "gain": 0.02576788291074006,
+      "leftChild": 48,
+      "rightChild": 49,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        21.25
+      ],
+      "numCategories": -1
+    },
+    "48": {
+      "id": 48,
+      "prediction": 0.0,
+      "impurityStats": [
+        5.0,
+        5.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "49": {
+      "id": 49,
+      "prediction": 1.0,
+      "impurityStats": [
+        3.0,
+        8.0
+      ],
+      "rawCount": 11,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "50": {
+      "id": 50,
+      "prediction": 1.0,
+      "impurityStats": [
+        16.0,
+        61.0
+      ],
+      "rawCount": 77,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "51": {
+      "id": 51,
+      "prediction": 1.0,
+      "impurityStats": [
+        77.0,
+        289.0
+      ],
+      "rawCount": 366,
+      "gain": 0.004304828881555506,
+      "leftChild": 52,
+      "rightChild": 63,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        44.05
+      ],
+      "numCategories": -1
+    },
+    "52": {
+      "id": 52,
+      "prediction": 1.0,
+      "impurityStats": [
+        55.0,
+        167.0
+      ],
+      "rawCount": 222,
+      "gain": 0.0071419560595030705,
+      "leftChild": 53,
+      "rightChild": 62,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        29.95
+      ],
+      "numCategories": -1
+    },
+    "53": {
+      "id": 53,
+      "prediction": 1.0,
+      "impurityStats": [
+        53.0,
+        144.0
+      ],
+      "rawCount": 197,
+      "gain": 0.00721576019085679,
+      "leftChild": 54,
+      "rightChild": 57,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        4.5
+      ],
+      "numCategories": -1
+    },
+    "54": {
+      "id": 54,
+      "prediction": 1.0,
+      "impurityStats": [
+        11.0,
+        15.0
+      ],
+      "rawCount": 26,
+      "gain": 0.1304733727810652,
+      "leftChild": 55,
+      "rightChild": 56,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        35.55
+      ],
+      "numCategories": -1
+    },
+    "55": {
+      "id": 55,
+      "prediction": 1.0,
+      "impurityStats": [
+        1.0,
+        9.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "56": {
+      "id": 56,
+      "prediction": 0.0,
+      "impurityStats": [
+        10.0,
+        6.0
+      ],
+      "rawCount": 16,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "57": {
+      "id": 57,
+      "prediction": 1.0,
+      "impurityStats": [
+        42.0,
+        129.0
+      ],
+      "rawCount": 171,
+      "gain": 0.008834103994605963,
+      "leftChild": 58,
+      "rightChild": 61,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        30.05
+      ],
+      "numCategories": -1
+    },
+    "58": {
+      "id": 58,
+      "prediction": 1.0,
+      "impurityStats": [
+        18.0,
+        34.0
+      ],
+      "rawCount": 52,
+      "gain": 0.033752465483234795,
+      "leftChild": 59,
+      "rightChild": 60,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        2.0,
+        3.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "59": {
+      "id": 59,
+      "prediction": 0.0,
+      "impurityStats": [
+        7.0,
+        5.0
+      ],
+      "rawCount": 12,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "60": {
+      "id": 60,
+      "prediction": 1.0,
+      "impurityStats": [
+        11.0,
+        29.0
+      ],
+      "rawCount": 40,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "61": {
+      "id": 61,
+      "prediction": 1.0,
+      "impurityStats": [
+        24.0,
+        95.0
+      ],
+      "rawCount": 119,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "62": {
+      "id": 62,
+      "prediction": 1.0,
+      "impurityStats": [
+        2.0,
+        23.0
+      ],
+      "rawCount": 25,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "63": {
+      "id": 63,
+      "prediction": 1.0,
+      "impurityStats": [
+        22.0,
+        122.0
+      ],
+      "rawCount": 144,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "64": {
+      "id": 64,
+      "prediction": 0.0,
+      "impurityStats": [
+        5505.0,
+        1520.0
+      ],
+      "rawCount": 7025,
+      "gain": 0.019473398934447106,
+      "leftChild": 65,
+      "rightChild": 102,
+      "featureIndex": 3,
+      "thresholdOrCategories": [
+        0.0,
+        1.0
+      ],
+      "numCategories": 6
+    },
+    "65": {
+      "id": 65,
+      "prediction": 0.0,
+      "impurityStats": [
+        4650.0,
+        926.0
+      ],
+      "rawCount": 5576,
+      "gain": 0.00242582413852388,
+      "leftChild": 66,
+      "rightChild": 91,
+      "featureIndex": 3,
+      "thresholdOrCategories": [
+        1.0
+      ],
+      "numCategories": 6
+    },
+    "66": {
+      "id": 66,
+      "prediction": 0.0,
+      "impurityStats": [
+        1748.0,
+        462.0
+      ],
+      "rawCount": 2210,
+      "gain": 0.0016746456956374112,
+      "leftChild": 67,
+      "rightChild": 78,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        15.5
+      ],
+      "numCategories": -1
+    },
+    "67": {
+      "id": 67,
+      "prediction": 0.0,
+      "impurityStats": [
+        1196.0,
+        278.0
+      ],
+      "rawCount": 1474,
+      "gain": 0.001938301227555339,
+      "leftChild": 68,
+      "rightChild": 73,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        0.045
+      ],
+      "numCategories": -1
+    },
+    "68": {
+      "id": 68,
+      "prediction": 0.0,
+      "impurityStats": [
+        25.0,
+        15.0
+      ],
+      "rawCount": 40,
+      "gain": 0.07008333333333333,
+      "leftChild": 69,
+      "rightChild": 70,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        0.0,
+        1.0,
+        3.0,
+        5.0,
+        6.0
+      ],
+      "numCategories": 11
+    },
+    "69": {
+      "id": 69,
+      "prediction": 0.0,
+      "impurityStats": [
+        13.0,
+        2.0
+      ],
+      "rawCount": 15,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "70": {
+      "id": 70,
+      "prediction": 1.0,
+      "impurityStats": [
+        12.0,
+        13.0
+      ],
+      "rawCount": 25,
+      "gain": 0.06432820512820517,
+      "leftChild": 71,
+      "rightChild": 72,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        0.015
+      ],
+      "numCategories": -1
+    },
+    "71": {
+      "id": 71,
+      "prediction": 0.0,
+      "impurityStats": [
+        8.0,
+        4.0
+      ],
+      "rawCount": 12,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "72": {
+      "id": 72,
+      "prediction": 1.0,
+      "impurityStats": [
+        4.0,
+        9.0
+      ],
+      "rawCount": 13,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "73": {
+      "id": 73,
+      "prediction": 0.0,
+      "impurityStats": [
+        1171.0,
+        263.0
+      ],
+      "rawCount": 1434,
+      "gain": 0.001833535138889654,
+      "leftChild": 74,
+      "rightChild": 75,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        35.55
+      ],
+      "numCategories": -1
+    },
+    "74": {
+      "id": 74,
+      "prediction": 0.0,
+      "impurityStats": [
+        1152.0,
+        251.0
+      ],
+      "rawCount": 1403,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "75": {
+      "id": 75,
+      "prediction": 0.0,
+      "impurityStats": [
+        19.0,
+        12.0
+      ],
+      "rawCount": 31,
+      "gain": 0.1207422823447798,
+      "leftChild": 76,
+      "rightChild": 77,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        0.0,
+        1.0,
+        2.0,
+        6.0
+      ],
+      "numCategories": 11
+    },
+    "76": {
+      "id": 76,
+      "prediction": 0.0,
+      "impurityStats": [
+        13.0,
+        2.0
+      ],
+      "rawCount": 15,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "77": {
+      "id": 77,
+      "prediction": 1.0,
+      "impurityStats": [
+        6.0,
+        10.0
+      ],
+      "rawCount": 16,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "78": {
+      "id": 78,
+      "prediction": 0.0,
+      "impurityStats": [
+        552.0,
+        184.0
+      ],
+      "rawCount": 736,
+      "gain": 0.0031462687769320263,
+      "leftChild": 79,
+      "rightChild": 84,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        3.0,
+        4.0
+      ],
+      "numCategories": 7
+    },
+    "79": {
+      "id": 79,
+      "prediction": 0.0,
+      "impurityStats": [
+        146.0,
+        32.0
+      ],
+      "rawCount": 178,
+      "gain": 0.01586782648329571,
+      "leftChild": 80,
+      "rightChild": 81,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        3.0,
+        5.0,
+        6.0
+      ],
+      "numCategories": 11
+    },
+    "80": {
+      "id": 80,
+      "prediction": 0.0,
+      "impurityStats": [
+        49.0,
+        2.0
+      ],
+      "rawCount": 51,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "81": {
+      "id": 81,
+      "prediction": 0.0,
+      "impurityStats": [
+        97.0,
+        30.0
+      ],
+      "rawCount": 127,
+      "gain": 0.02514518362370078,
+      "leftChild": 82,
+      "rightChild": 83,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        21.05
+      ],
+      "numCategories": -1
+    },
+    "82": {
+      "id": 82,
+      "prediction": 0.0,
+      "impurityStats": [
+        92.0,
+        23.0
+      ],
+      "rawCount": 115,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "83": {
+      "id": 83,
+      "prediction": 1.0,
+      "impurityStats": [
+        5.0,
+        7.0
+      ],
+      "rawCount": 12,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "84": {
+      "id": 84,
+      "prediction": 0.0,
+      "impurityStats": [
+        406.0,
+        152.0
+      ],
+      "rawCount": 558,
+      "gain": 0.0034936216141166487,
+      "leftChild": 85,
+      "rightChild": 90,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "85": {
+      "id": 85,
+      "prediction": 0.0,
+      "impurityStats": [
+        203.0,
+        60.0
+      ],
+      "rawCount": 263,
+      "gain": 0.011991051742413605,
+      "leftChild": 86,
+      "rightChild": 89,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        3.45
+      ],
+      "numCategories": -1
+    },
+    "86": {
+      "id": 86,
+      "prediction": 0.0,
+      "impurityStats": [
+        12.0,
+        11.0
+      ],
+      "rawCount": 23,
+      "gain": 0.22012505452959155,
+      "leftChild": 87,
+      "rightChild": 88,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "87": {
+      "id": 87,
+      "prediction": 0.0,
+      "impurityStats": [
+        9.0,
+        1.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "88": {
+      "id": 88,
+      "prediction": 1.0,
+      "impurityStats": [
+        3.0,
+        10.0
+      ],
+      "rawCount": 13,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "89": {
+      "id": 89,
+      "prediction": 0.0,
+      "impurityStats": [
+        191.0,
+        49.0
+      ],
+      "rawCount": 240,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "90": {
+      "id": 90,
+      "prediction": 0.0,
+      "impurityStats": [
+        203.0,
+        92.0
+      ],
+      "rawCount": 295,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "91": {
+      "id": 91,
+      "prediction": 0.0,
+      "impurityStats": [
+        2902.0,
+        464.0
+      ],
+      "rawCount": 3366,
+      "gain": 0.0006012841567863969,
+      "leftChild": 92,
+      "rightChild": 93,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        2.0,
+        3.0,
+        5.0,
+        7.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "92": {
+      "id": 92,
+      "prediction": 0.0,
+      "impurityStats": [
+        1450.0,
+        198.0
+      ],
+      "rawCount": 1648,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "93": {
+      "id": 93,
+      "prediction": 0.0,
+      "impurityStats": [
+        1452.0,
+        266.0
+      ],
+      "rawCount": 1718,
+      "gain": 0.0005621464711614288,
+      "leftChild": 94,
+      "rightChild": 101,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        22.55
+      ],
+      "numCategories": -1
+    },
+    "94": {
+      "id": 94,
+      "prediction": 0.0,
+      "impurityStats": [
+        114.0,
+        12.0
+      ],
+      "rawCount": 126,
+      "gain": 0.00768506327262089,
+      "leftChild": 95,
+      "rightChild": 96,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        8.5
+      ],
+      "numCategories": -1
+    },
+    "95": {
+      "id": 95,
+      "prediction": 0.0,
+      "impurityStats": [
+        60.0,
+        2.0
+      ],
+      "rawCount": 62,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "96": {
+      "id": 96,
+      "prediction": 0.0,
+      "impurityStats": [
+        54.0,
+        10.0
+      ],
+      "rawCount": 64,
+      "gain": 0.03377207050342143,
+      "leftChild": 97,
+      "rightChild": 98,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        0.0,
+        4.0,
+        5.0
+      ],
+      "numCategories": 7
+    },
+    "97": {
+      "id": 97,
+      "prediction": 0.0,
+      "impurityStats": [
+        32.0,
+        1.0
+      ],
+      "rawCount": 33,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "98": {
+      "id": 98,
+      "prediction": 0.0,
+      "impurityStats": [
+        22.0,
+        9.0
+      ],
+      "rawCount": 31,
+      "gain": 0.07160155141424632,
+      "leftChild": 99,
+      "rightChild": 100,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        7.25
+      ],
+      "numCategories": -1
+    },
+    "99": {
+      "id": 99,
+      "prediction": 1.0,
+      "impurityStats": [
+        5.0,
+        6.0
+      ],
+      "rawCount": 11,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "100": {
+      "id": 100,
+      "prediction": 0.0,
+      "impurityStats": [
+        17.0,
+        3.0
+      ],
+      "rawCount": 20,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "101": {
+      "id": 101,
+      "prediction": 0.0,
+      "impurityStats": [
+        1338.0,
+        254.0
+      ],
+      "rawCount": 1592,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "102": {
+      "id": 102,
+      "prediction": 0.0,
+      "impurityStats": [
+        855.0,
+        594.0
+      ],
+      "rawCount": 1449,
+      "gain": 0.005142449767819884,
+      "leftChild": 103,
+      "rightChild": 122,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        15.5
+      ],
+      "numCategories": -1
+    },
+    "103": {
+      "id": 103,
+      "prediction": 0.0,
+      "impurityStats": [
+        632.0,
+        382.0
+      ],
+      "rawCount": 1014,
+      "gain": 0.004503391072098378,
+      "leftChild": 104,
+      "rightChild": 107,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        0.0,
+        2.0,
+        5.0,
+        6.0,
+        7.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "104": {
+      "id": 104,
+      "prediction": 0.0,
+      "impurityStats": [
+        397.0,
+        202.0
+      ],
+      "rawCount": 599,
+      "gain": 0.0045454442672736625,
+      "leftChild": 105,
+      "rightChild": 106,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        44.05
+      ],
+      "numCategories": -1
+    },
+    "105": {
+      "id": 105,
+      "prediction": 0.0,
+      "impurityStats": [
+        391.0,
+        192.0
+      ],
+      "rawCount": 583,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "106": {
+      "id": 106,
+      "prediction": 1.0,
+      "impurityStats": [
+        6.0,
+        10.0
+      ],
+      "rawCount": 16,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "107": {
+      "id": 107,
+      "prediction": 0.0,
+      "impurityStats": [
+        235.0,
+        180.0
+      ],
+      "rawCount": 415,
+      "gain": 0.008287102712373678,
+      "leftChild": 108,
+      "rightChild": 115,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "108": {
+      "id": 108,
+      "prediction": 0.0,
+      "impurityStats": [
+        194.0,
+        129.0
+      ],
+      "rawCount": 323,
+      "gain": 0.011987168437388174,
+      "leftChild": 109,
+      "rightChild": 110,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        23.05
+      ],
+      "numCategories": -1
+    },
+    "109": {
+      "id": 109,
+      "prediction": 0.0,
+      "impurityStats": [
+        108.0,
+        51.0
+      ],
+      "rawCount": 159,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "110": {
+      "id": 110,
+      "prediction": 0.0,
+      "impurityStats": [
+        86.0,
+        78.0
+      ],
+      "rawCount": 164,
+      "gain": 0.02254521562325207,
+      "leftChild": 111,
+      "rightChild": 114,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        6.75
+      ],
+      "numCategories": -1
+    },
+    "111": {
+      "id": 111,
+      "prediction": 1.0,
+      "impurityStats": [
+        9.0,
+        21.0
+      ],
+      "rawCount": 30,
+      "gain": 0.06976076555023922,
+      "leftChild": 112,
+      "rightChild": 113,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        1.0,
+        6.0,
+        8.0,
+        9.0
+      ],
+      "numCategories": 11
+    },
+    "112": {
+      "id": 112,
+      "prediction": 0.0,
+      "impurityStats": [
+        6.0,
+        5.0
+      ],
+      "rawCount": 11,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "113": {
+      "id": 113,
+      "prediction": 1.0,
+      "impurityStats": [
+        3.0,
+        16.0
+      ],
+      "rawCount": 19,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "114": {
+      "id": 114,
+      "prediction": 0.0,
+      "impurityStats": [
+        77.0,
+        57.0
+      ],
+      "rawCount": 134,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "115": {
+      "id": 115,
+      "prediction": 1.0,
+      "impurityStats": [
+        41.0,
+        51.0
+      ],
+      "rawCount": 92,
+      "gain": 0.04413808071983566,
+      "leftChild": 116,
+      "rightChild": 121,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        5.235
+      ],
+      "numCategories": -1
+    },
+    "116": {
+      "id": 116,
+      "prediction": 1.0,
+      "impurityStats": [
+        27.0,
+        46.0
+      ],
+      "rawCount": 73,
+      "gain": 0.04026061872946199,
+      "leftChild": 117,
+      "rightChild": 120,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        8.5
+      ],
+      "numCategories": -1
+    },
+    "117": {
+      "id": 117,
+      "prediction": 1.0,
+      "impurityStats": [
+        21.0,
+        22.0
+      ],
+      "rawCount": 43,
+      "gain": 0.06734370931234104,
+      "leftChild": 118,
+      "rightChild": 119,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        2.965
+      ],
+      "numCategories": -1
+    },
+    "118": {
+      "id": 118,
+      "prediction": 0.0,
+      "impurityStats": [
+        17.0,
+        10.0
+      ],
+      "rawCount": 27,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "119": {
+      "id": 119,
+      "prediction": 1.0,
+      "impurityStats": [
+        4.0,
+        12.0
+      ],
+      "rawCount": 16,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "120": {
+      "id": 120,
+      "prediction": 1.0,
+      "impurityStats": [
+        6.0,
+        24.0
+      ],
+      "rawCount": 30,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "121": {
+      "id": 121,
+      "prediction": 0.0,
+      "impurityStats": [
+        14.0,
+        5.0
+      ],
+      "rawCount": 19,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "122": {
+      "id": 122,
+      "prediction": 0.0,
+      "impurityStats": [
+        223.0,
+        212.0
+      ],
+      "rawCount": 435,
+      "gain": 0.012514189382954899,
+      "leftChild": 123,
+      "rightChild": 136,
+      "featureIndex": 2,
+      "thresholdOrCategories": [
+        4.0,
+        6.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "123": {
+      "id": 123,
+      "prediction": 0.0,
+      "impurityStats": [
+        78.0,
+        44.0
+      ],
+      "rawCount": 122,
+      "gain": 0.020620943072378356,
+      "leftChild": 124,
+      "rightChild": 131,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "124": {
+      "id": 124,
+      "prediction": 0.0,
+      "impurityStats": [
+        49.0,
+        18.0
+      ],
+      "rawCount": 67,
+      "gain": 0.020550384017475443,
+      "leftChild": 125,
+      "rightChild": 126,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        3.0,
+        4.0
+      ],
+      "numCategories": 7
+    },
+    "125": {
+      "id": 125,
+      "prediction": 0.0,
+      "impurityStats": [
+        13.0,
+        1.0
+      ],
+      "rawCount": 14,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "126": {
+      "id": 126,
+      "prediction": 0.0,
+      "impurityStats": [
+        36.0,
+        17.0
+      ],
+      "rawCount": 53,
+      "gain": 0.024421502313990817,
+      "leftChild": 127,
+      "rightChild": 128,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        2.965
+      ],
+      "numCategories": -1
+    },
+    "127": {
+      "id": 127,
+      "prediction": 0.0,
+      "impurityStats": [
+        15.0,
+        3.0
+      ],
+      "rawCount": 18,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "128": {
+      "id": 128,
+      "prediction": 0.0,
+      "impurityStats": [
+        21.0,
+        14.0
+      ],
+      "rawCount": 35,
+      "gain": 0.031633986928104624,
+      "leftChild": 129,
+      "rightChild": 130,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        23.65
+      ],
+      "numCategories": -1
+    },
+    "129": {
+      "id": 129,
+      "prediction": 1.0,
+      "impurityStats": [
+        8.0,
+        9.0
+      ],
+      "rawCount": 17,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "130": {
+      "id": 130,
+      "prediction": 0.0,
+      "impurityStats": [
+        13.0,
+        5.0
+      ],
+      "rawCount": 18,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "131": {
+      "id": 131,
+      "prediction": 0.0,
+      "impurityStats": [
+        29.0,
+        26.0
+      ],
+      "rawCount": 55,
+      "gain": 0.03239669421487623,
+      "leftChild": 132,
+      "rightChild": 133,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        1.2850000000000001
+      ],
+      "numCategories": -1
+    },
+    "132": {
+      "id": 132,
+      "prediction": 1.0,
+      "impurityStats": [
+        3.0,
+        8.0
+      ],
+      "rawCount": 11,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "133": {
+      "id": 133,
+      "prediction": 0.0,
+      "impurityStats": [
+        26.0,
+        18.0
+      ],
+      "rawCount": 44,
+      "gain": 0.04978123480797263,
+      "leftChild": 134,
+      "rightChild": 135,
+      "featureIndex": 6,
+      "thresholdOrCategories": [
+        5.235
+      ],
+      "numCategories": -1
+    },
+    "134": {
+      "id": 134,
+      "prediction": 0.0,
+      "impurityStats": [
+        23.0,
+        11.0
+      ],
+      "rawCount": 34,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "135": {
+      "id": 135,
+      "prediction": 1.0,
+      "impurityStats": [
+        3.0,
+        7.0
+      ],
+      "rawCount": 10,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "136": {
+      "id": 136,
+      "prediction": 1.0,
+      "impurityStats": [
+        145.0,
+        168.0
+      ],
+      "rawCount": 313,
+      "gain": 0.01959344776154623,
+      "leftChild": 137,
+      "rightChild": 146,
+      "featureIndex": 1,
+      "thresholdOrCategories": [
+        0.0,
+        1.0,
+        4.0,
+        6.0,
+        7.0,
+        8.0
+      ],
+      "numCategories": 11
+    },
+    "137": {
+      "id": 137,
+      "prediction": 0.0,
+      "impurityStats": [
+        96.0,
+        78.0
+      ],
+      "rawCount": 174,
+      "gain": 0.01877317792170441,
+      "leftChild": 138,
+      "rightChild": 145,
+      "featureIndex": 0,
+      "thresholdOrCategories": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "numCategories": 7
+    },
+    "138": {
+      "id": 138,
+      "prediction": 1.0,
+      "impurityStats": [
+        59.0,
+        62.0
+      ],
+      "rawCount": 121,
+      "gain": 0.02064861514029151,
+      "leftChild": 139,
+      "rightChild": 142,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        17.85
+      ],
+      "numCategories": -1
+    },
+    "139": {
+      "id": 139,
+      "prediction": 0.0,
+      "impurityStats": [
+        43.0,
+        33.0
+      ],
+      "rawCount": 76,
+      "gain": 0.041263745488122214,
+      "leftChild": 140,
+      "rightChild": 141,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        25.15
+      ],
+      "numCategories": -1
+    },
+    "140": {
+      "id": 140,
+      "prediction": 0.0,
+      "impurityStats": [
+        36.0,
+        19.0
+      ],
+      "rawCount": 55,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "141": {
+      "id": 141,
+      "prediction": 1.0,
+      "impurityStats": [
+        7.0,
+        14.0
+      ],
+      "rawCount": 21,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "142": {
+      "id": 142,
+      "prediction": 1.0,
+      "impurityStats": [
+        16.0,
+        29.0
+      ],
+      "rawCount": 45,
+      "gain": 0.09155995401609435,
+      "leftChild": 143,
+      "rightChild": 144,
+      "featureIndex": 7,
+      "thresholdOrCategories": [
+        19.5
+      ],
+      "numCategories": -1
+    },
+    "143": {
+      "id": 143,
+      "prediction": 1.0,
+      "impurityStats": [
+        2.0,
+        17.0
+      ],
+      "rawCount": 19,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "144": {
+      "id": 144,
+      "prediction": 0.0,
+      "impurityStats": [
+        14.0,
+        12.0
+      ],
+      "rawCount": 26,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "145": {
+      "id": 145,
+      "prediction": 0.0,
+      "impurityStats": [
+        37.0,
+        16.0
+      ],
+      "rawCount": 53,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "146": {
+      "id": 146,
+      "prediction": 1.0,
+      "impurityStats": [
+        49.0,
+        90.0
+      ],
+      "rawCount": 139,
+      "gain": 0.00859899195670566,
+      "leftChild": 147,
+      "rightChild": 148,
+      "featureIndex": 5,
+      "thresholdOrCategories": [
+        19.25
+      ],
+      "numCategories": -1
+    },
+    "147": {
+      "id": 147,
+      "prediction": 1.0,
+      "impurityStats": [
+        27.0,
+        62.0
+      ],
+      "rawCount": 89,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "148": {
+      "id": 148,
+      "prediction": 1.0,
+      "impurityStats": [
+        22.0,
+        28.0
+      ],
+      "rawCount": 50,
+      "gain": 0.032211764705882384,
+      "leftChild": 149,
+      "rightChild": 150,
+      "featureIndex": 4,
+      "thresholdOrCategories": [
+        20.55
+      ],
+      "numCategories": -1
+    },
+    "149": {
+      "id": 149,
+      "prediction": 0.0,
+      "impurityStats": [
+        10.0,
+        6.0
+      ],
+      "rawCount": 16,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    },
+    "150": {
+      "id": 150,
+      "prediction": 1.0,
+      "impurityStats": [
+        12.0,
+        22.0
+      ],
+      "rawCount": 34,
+      "gain": -1.0,
+      "leftChild": -1,
+      "rightChild": -1,
+      "featureIndex": -1,
+      "thresholdOrCategories": [],
+      "numCategories": -1
+    }
+  },
+  "features": [
+    "airline_idx",
+    "origin_idx",
+    "dest_idx",
+    "weather_idx",
+    "temperature",
+    "wind_speed",
+    "precipitation",
+    "departure_hour"
+  ]
+}

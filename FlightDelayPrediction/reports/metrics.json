@@ -1,0 +1,22 @@
+{
+  "test_count": 1921,
+  "accuracy": 0.736596,
+  "f1_score": 0.702755,
+  "precision": 0.70942,
+  "recall": 0.736596,
+  "confusion_matrix": {
+    "TN": 1263,
+    "FP": 111,
+    "FN": 395,
+    "TP": 152
+  },
+  "class_distribution": {
+    "actual_on_time": 1374,
+    "actual_delayed": 547,
+    "predicted_on_time": 1658,
+    "predicted_delayed": 263
+  },
+  "dataset": "SYNTHETIC \u2014 for educational purposes only",
+  "model": "Decision Tree (PySpark MLlib)",
+  "split": "80% train / 20% test (seed=42)"
+}
